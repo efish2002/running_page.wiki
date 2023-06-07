@@ -12,4 +12,5 @@
 ![image](https://github.com/efish2002/running_page/assets/10509616/5ae5fc50-5d25-442d-b7e4-e5f0f42e00fd)
 * 设置`Settings`>>`Page`
 ![image](https://github.com/efish2002/running_page/assets/10509616/90050c77-6b7c-4195-8dfd-b1e98d7c5d7a)
-* 运行`Action`中的`workflow`的`Run Data Sync`同步Garmin的运动数据
+* 运行`Action`中的`workflow`的`Run Data Sync`同步Garmin的运动数据，等待`Run Data Sync`、`Publish GitHub Pages`、`pages-build-deployment`
+全部运行完成，浏览器打开https://efish2002.github.io/running_page/
