@@ -1,1 +1,1 @@
-Welcome to the running_page wiki!
+这里记录我的跑步故事。
